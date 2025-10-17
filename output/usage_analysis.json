@@ -1,0 +1,4446 @@
+{
+  "on_demand": {
+    "keep_on_demand": [
+      {
+        "table_name": "nobias-tfstate-cron (ap-south-1)",
+        "billing_mode": "PAY_PER_REQUEST",
+        "recommendation": "KEEP_ON_DEMAND",
+        "reasons": [],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 36.0,
+            "avg": 0.26944444444444443,
+            "median": 0.0,
+            "stdev": 2.2818531185787188,
+            "total": 194.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 42.0,
+            "avg": 0.28055555555555556,
+            "median": 0.0,
+            "stdev": 2.468530100934167,
+            "total": 202.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "provisioned_wcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "rcu_utilization": 0,
+          "wcu_utilization": 0,
+          "period_seconds": 3600
+        },
+        "hourly_rcu_rate": 3.1185699588477366e-06,
+        "hourly_wcu_rate": 3.247170781893004e-06,
+        "rcu_variability": 8.468733223591121,
+        "wcu_variability": 8.798721151844557
+      },
+      {
+        "table_name": "nobias-tfstate-integration (ap-south-1)",
+        "billing_mode": "PAY_PER_REQUEST",
+        "recommendation": "KEEP_ON_DEMAND",
+        "reasons": [],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 24.0,
+            "avg": 0.2407766990291262,
+            "median": 0.0,
+            "stdev": 1.9307786021061426,
+            "total": 124.0,
+            "count": 515
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 20.0,
+            "avg": 0.18640776699029127,
+            "median": 0.0,
+            "stdev": 1.5657477014292551,
+            "total": 96.0,
+            "count": 515
+          },
+          "provisioned_rcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "provisioned_wcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "rcu_utilization": 0,
+          "wcu_utilization": 0,
+          "period_seconds": 3600
+        },
+        "hourly_rcu_rate": 2.786767349874146e-06,
+        "hourly_wcu_rate": 2.157497303128371e-06,
+        "rcu_variability": 8.018959516811803,
+        "wcu_variability": 8.399584023292357
+      },
+      {
+        "table_name": "nobias-tfstate-admin (ap-south-1)",
+        "billing_mode": "PAY_PER_REQUEST",
+        "recommendation": "KEEP_ON_DEMAND",
+        "reasons": [],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 10.0,
+            "avg": 0.03611111111111111,
+            "median": 0.0,
+            "stdev": 0.48776563478784324,
+            "total": 26.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 7.0,
+            "avg": 0.02638888888888889,
+            "median": 0.0,
+            "stdev": 0.3775674485169112,
+            "total": 19.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "provisioned_wcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "rcu_utilization": 0,
+          "wcu_utilization": 0,
+          "period_seconds": 3600
+        },
+        "hourly_rcu_rate": 4.179526748971193e-07,
+        "hourly_wcu_rate": 3.054269547325103e-07,
+        "rcu_variability": 13.507356040278736,
+        "wcu_variability": 14.307819101693477
+      },
+      {
+        "table_name": "nobias-tfstate-nobi-chatbot (ap-south-1)",
+        "billing_mode": "PAY_PER_REQUEST",
+        "recommendation": "KEEP_ON_DEMAND",
+        "reasons": [],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 1.0,
+            "avg": 0.001388888888888889,
+            "median": 0.0,
+            "stdev": 0.037267799624996496,
+            "total": 1.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "provisioned_wcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "rcu_utilization": 0,
+          "wcu_utilization": 0,
+          "period_seconds": 3600
+        },
+        "hourly_rcu_rate": 1.6075102880658437e-08,
+        "hourly_wcu_rate": 0,
+        "rcu_variability": 26.832815729997478,
+        "wcu_variability": 0
+      },
+      {
+        "table_name": "nobias-tfstate-stage (ap-south-1)",
+        "billing_mode": "PAY_PER_REQUEST",
+        "recommendation": "KEEP_ON_DEMAND",
+        "reasons": [],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 15.0,
+            "avg": 0.0375,
+            "median": 0.0,
+            "stdev": 0.6437756975980085,
+            "total": 27.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 10.0,
+            "avg": 0.027777777777777776,
+            "median": 0.0,
+            "stdev": 0.48258178584981615,
+            "total": 20.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "provisioned_wcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "rcu_utilization": 0,
+          "wcu_utilization": 0,
+          "period_seconds": 3600
+        },
+        "hourly_rcu_rate": 4.3402777777777775e-07,
+        "hourly_wcu_rate": 3.215020576131687e-07,
+        "rcu_variability": 17.167351935946893,
+        "wcu_variability": 17.37294429059338
+      },
+      {
+        "table_name": "nobias-tfstate-prod (ap-south-1)",
+        "billing_mode": "PAY_PER_REQUEST",
+        "recommendation": "KEEP_ON_DEMAND",
+        "reasons": [],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 3.0,
+            "avg": 0.004166666666666667,
+            "median": 0.0,
+            "stdev": 0.11180339887498948,
+            "total": 3.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 2.0,
+            "avg": 0.002777777777777778,
+            "median": 0.0,
+            "stdev": 0.07453559924999299,
+            "total": 2.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "provisioned_wcu": {
+            "min": 0,
+            "max": 0,
+            "avg": 0,
+            "median": 0,
+            "stdev": 0,
+            "total": 0,
+            "count": 0
+          },
+          "rcu_utilization": 0,
+          "wcu_utilization": 0,
+          "period_seconds": 3600
+        },
+        "hourly_rcu_rate": 4.8225308641975306e-08,
+        "hourly_wcu_rate": 3.2150205761316875e-08,
+        "rcu_variability": 26.832815729997478,
+        "wcu_variability": 26.832815729997478
+      }
+    ],
+    "consider_provisioned": []
+  },
+  "provisioned": {
+    "ok": [],
+    "reduce_capacity": [
+      {
+        "table_name": "FinanceStocksMetaIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "REDUCE_CAPACITY",
+        "reasons": [
+          "RCU over-provisioned: 0.1% utilization (provisioned 50 RCU, avg rate 0.00 RCU, peak hour rate 1.28 RCU, wasting 50.00 RCU)",
+          "WCU over-provisioned: 3.0% utilization (provisioned 14 WCU, avg rate 0.02 WCU, peak hour rate 12.18 WCU, wasting 14.44 WCU)"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 4618.5,
+            "avg": 225.99652777777777,
+            "median": 0.0,
+            "stdev": 777.4284231025595,
+            "total": 162717.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 43834.0,
+            "avg": 1584.9583333333333,
+            "median": 0.0,
+            "stdev": 7616.310915535168,
+            "total": 1141170.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 50.0,
+            "max": 50.0,
+            "avg": 50.0,
+            "median": 50.0,
+            "stdev": 0.0,
+            "total": 36000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 163.75,
+            "avg": 14.462847222222223,
+            "median": 10.0,
+            "stdev": 22.410374536698324,
+            "total": 10413.25,
+            "count": 720
+          },
+          "rcu_utilization": 0.0012555362654320986,
+          "wcu_utilization": 0.030441184708584413,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0012555362654320986,
+        "wcu_utilization": 0.030441184708584413,
+        "suggested_provisioned_rcu": 2,
+        "suggested_provisioned_wcu": 1,
+        "potential_savings_rcu": 48.0,
+        "potential_savings_wcu": 13.462847222222223,
+        "peak_rcu_per_second": 1.2829166666666667,
+        "peak_wcu_per_second": 12.176111111111112,
+        "consumed_rcu_per_second": 0.002615700552983539,
+        "consumed_wcu_per_second": 0.018344425154320988,
+        "current_monthly_cost": 11.4486125,
+        "reduced_monthly_cost": 0.6552,
+        "monthly_savings": 10.793412499999999,
+        "ondemand_monthly_cost": 1.4671418750000003,
+        "ondemand_monthly_savings": 9.981470625
+      },
+      {
+        "table_name": "FinanceStocksMetaIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "REDUCE_CAPACITY",
+        "reasons": [
+          "RCU over-provisioned: 0.1% utilization (provisioned 50 RCU, avg rate 0.00 RCU, peak hour rate 1.04 RCU, wasting 50.00 RCU)",
+          "WCU over-provisioned: 4.3% utilization (provisioned 17 WCU, avg rate 0.03 WCU, peak hour rate 18.28 WCU, wasting 16.58 WCU)"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 3738.5,
+            "avg": 154.68958333333333,
+            "median": 0.0,
+            "stdev": 742.38789853696,
+            "total": 111376.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 65809.0,
+            "avg": 2555.9152777777776,
+            "median": 0.0,
+            "stdev": 12272.583137645472,
+            "total": 1840259.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 50.0,
+            "max": 50.0,
+            "avg": 50.0,
+            "median": 50.0,
+            "stdev": 0.0,
+            "total": 36000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 280.57142857142856,
+            "avg": 16.607785493827162,
+            "median": 10.0,
+            "stdev": 32.79308410693658,
+            "total": 11957.605555555554,
+            "count": 720
+          },
+          "rcu_utilization": 0.000859386574074074,
+          "wcu_utilization": 0.04274961681756241,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.000859386574074074,
+        "wcu_utilization": 0.04274961681756241,
+        "suggested_provisioned_rcu": 2,
+        "suggested_provisioned_wcu": 1,
+        "potential_savings_rcu": 48.0,
+        "potential_savings_wcu": 15.607785493827162,
+        "peak_rcu_per_second": 1.0384722222222222,
+        "peak_wcu_per_second": 18.280277777777776,
+        "consumed_rcu_per_second": 0.0017903886959876544,
+        "consumed_wcu_per_second": 0.02958235275205761,
+        "current_monthly_cost": 12.45244361111111,
+        "reduced_monthly_cost": 0.6552,
+        "monthly_savings": 11.79724361111111,
+        "ondemand_monthly_cost": 2.328167875,
+        "ondemand_monthly_savings": 10.12427573611111
+      },
+      {
+        "table_name": "FinanceAuthorsMetaIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "REDUCE_CAPACITY",
+        "reasons": [
+          "RCU over-provisioned: 0.3% utilization (provisioned 26 RCU, avg rate 0.00 RCU, peak hour rate 1.77 RCU, wasting 25.55 RCU)",
+          "WCU over-provisioned: 6.9% utilization (provisioned 11 WCU, avg rate 0.03 WCU, peak hour rate 18.19 WCU, wasting 10.84 WCU)"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 6369.0,
+            "avg": 263.1486111111111,
+            "median": 0.0,
+            "stdev": 1262.9105780270604,
+            "total": 189467.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 65501.0,
+            "avg": 2686.3597222222224,
+            "median": 0.0,
+            "stdev": 12892.549875699604,
+            "total": 1934179.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 53.125,
+            "avg": 25.554083994708996,
+            "median": 25.0,
+            "stdev": 3.1120309959760073,
+            "total": 18398.94047619048,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 256.25,
+            "avg": 10.866875551146384,
+            "median": 5.0,
+            "stdev": 30.961196352911998,
+            "total": 7824.1503968253965,
+            "count": 720
+          },
+          "rcu_utilization": 0.002860475704583576,
+          "wcu_utilization": 0.06866840707234353,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.002860475704583576,
+        "wcu_utilization": 0.06866840707234353,
+        "suggested_provisioned_rcu": 1,
+        "suggested_provisioned_wcu": 1,
+        "potential_savings_rcu": 24.554083994708996,
+        "potential_savings_wcu": 9.866875551146384,
+        "peak_rcu_per_second": 1.7691666666666668,
+        "peak_wcu_per_second": 18.19472222222222,
+        "consumed_rcu_per_second": 0.0030457015174897117,
+        "consumed_wcu_per_second": 0.031092126414609057,
+        "current_monthly_cost": 7.477560019841269,
+        "reduced_monthly_cost": 0.5616,
+        "monthly_savings": 6.915960019841268,
+        "ondemand_monthly_cost": 2.4650905000000005,
+        "ondemand_monthly_savings": 5.012469519841268
+      },
+      {
+        "table_name": "RawFinanceArticlesIndiaTest (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "REDUCE_CAPACITY",
+        "reasons": [
+          "WCU over-provisioned: 23.5% utilization (provisioned 157 WCU, avg rate 1.54 WCU, peak hour rate 428.93 WCU, wasting 155.46 WCU)"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 10498.0,
+            "max": 1544160.0,
+            "avg": 132699.45555555556,
+            "median": 111000.5,
+            "stdev": 125674.1083319915,
+            "total": 95543608.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 2328.0,
+            "avg": 156.99747354497356,
+            "median": 107.86111111111111,
+            "stdev": 199.35060753531144,
+            "total": 113038.18095238085,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.23478696213531108,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.23478696213531108,
+        "suggested_provisioned_rcu": 1,
+        "suggested_provisioned_wcu": 7,
+        "potential_savings_rcu": 4.0,
+        "potential_savings_wcu": 149.99747354497356,
+        "peak_rcu_per_second": 0.0,
+        "peak_wcu_per_second": 428.93333333333334,
+        "consumed_rcu_per_second": 0.0,
+        "consumed_wcu_per_second": 1.5358733281893004,
+        "current_monthly_cost": 73.94281761904763,
+        "reduced_monthly_cost": 3.3696,
+        "monthly_savings": 70.57321761904763,
+        "ondemand_monthly_cost": 119.42951000000001,
+        "ondemand_monthly_savings": -45.48669238095238
+      },
+      {
+        "table_name": "FinanceStocksMeta (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "REDUCE_CAPACITY",
+        "reasons": [
+          "RCU over-provisioned: 2.5% utilization (provisioned 74 RCU, avg rate 0.08 RCU, peak hour rate 47.85 RCU, wasting 74.04 RCU)",
+          "WCU over-provisioned: 0.0% utilization (provisioned 20 WCU, avg rate 0.00 WCU, peak hour rate 0.00 WCU, wasting 20.00 WCU)"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 172259.0,
+            "avg": 6621.975694444444,
+            "median": 2.0,
+            "stdev": 30144.653518194948,
+            "total": 4767822.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 50.0,
+            "max": 1076.0,
+            "avg": 74.11269235008818,
+            "median": 50.0,
+            "stdev": 122.2493989482941,
+            "total": 53361.138492063496,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.02481946930509867,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.02481946930509867,
+        "wcu_utilization": 0.0,
+        "suggested_provisioned_rcu": 3,
+        "suggested_provisioned_wcu": 1,
+        "potential_savings_rcu": 71.11269235008818,
+        "potential_savings_wcu": 19.0,
+        "peak_rcu_per_second": 47.84972222222222,
+        "peak_wcu_per_second": 0.0,
+        "consumed_rcu_per_second": 0.07664323720421812,
+        "consumed_wcu_per_second": 0.0,
+        "current_monthly_cost": 16.296948003968254,
+        "reduced_monthly_cost": 0.7487999999999999,
+        "monthly_savings": 15.548148003968254,
+        "ondemand_monthly_cost": 1.1919556249999999,
+        "ondemand_monthly_savings": 15.104992378968253
+      },
+      {
+        "table_name": "RawFinanceArticles (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "REDUCE_CAPACITY",
+        "reasons": [
+          "WCU over-provisioned: 10.4% utilization (provisioned 10 WCU, avg rate 0.05 WCU, peak hour rate 4.68 WCU, wasting 10.39 WCU)"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 139.0,
+            "max": 16864.0,
+            "avg": 3907.801388888889,
+            "median": 2698.5,
+            "stdev": 3329.9819532392844,
+            "total": 2813617.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 24.333333333333332,
+            "avg": 10.431547619047619,
+            "median": 10.0,
+            "stdev": 1.718339910929368,
+            "total": 7510.714285714284,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.10405938077878164,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.10405938077878164,
+        "suggested_provisioned_rcu": 1,
+        "suggested_provisioned_wcu": 1,
+        "potential_savings_rcu": 0.0,
+        "potential_savings_wcu": 9.431547619047619,
+        "peak_rcu_per_second": 0.0,
+        "peak_wcu_per_second": 4.684444444444445,
+        "consumed_rcu_per_second": 0.0,
+        "consumed_wcu_per_second": 0.04522918274176955,
+        "current_monthly_cost": 4.975564285714285,
+        "reduced_monthly_cost": 0.5616,
+        "monthly_savings": 4.413964285714285,
+        "ondemand_monthly_cost": 3.5170212500000004,
+        "ondemand_monthly_savings": 1.458543035714285
+      },
+      {
+        "table_name": "FinanceAuthorsMetaIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "REDUCE_CAPACITY",
+        "reasons": [
+          "RCU over-provisioned: 0.0% utilization (provisioned 25 RCU, avg rate 0.00 RCU, peak hour rate 0.00 RCU, wasting 25.00 RCU)"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 16.5,
+            "avg": 0.10416666666666667,
+            "median": 0.0,
+            "stdev": 0.9465459497819843,
+            "total": 75.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 37521.0,
+            "avg": 1418.1569444444444,
+            "median": 0.0,
+            "stdev": 6812.972576125588,
+            "total": 1021073.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 25.0,
+            "avg": 25.0,
+            "median": 25.0,
+            "stdev": 0.0,
+            "total": 18000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 60.166666666666664,
+            "avg": 6.457175925925926,
+            "median": 5.0,
+            "stdev": 7.144316599172234,
+            "total": 4649.166666666665,
+            "count": 720
+          },
+          "rcu_utilization": 1.1574074074074074e-06,
+          "wcu_utilization": 0.061006930752225616,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 1.1574074074074074e-06,
+        "wcu_utilization": 0.061006930752225616,
+        "suggested_provisioned_rcu": 1,
+        "suggested_provisioned_wcu": 1,
+        "potential_savings_rcu": 24.0,
+        "potential_savings_wcu": 5.457175925925926,
+        "peak_rcu_per_second": 0.004583333333333333,
+        "peak_wcu_per_second": 10.4225,
+        "consumed_rcu_per_second": 1.2056327160493827e-06,
+        "consumed_wcu_per_second": 0.016413853523662553,
+        "current_monthly_cost": 5.361958333333333,
+        "reduced_monthly_cost": 0.5616,
+        "monthly_savings": 4.800358333333333,
+        "ondemand_monthly_cost": 1.2763600000000002,
+        "ondemand_monthly_savings": 4.0855983333333326
+      },
+      {
+        "table_name": "RawFinanceArticlesIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "REDUCE_CAPACITY",
+        "reasons": [
+          "RCU over-provisioned: 0.0% utilization (provisioned 1000 RCU, avg rate 0.00 RCU, peak hour rate 0.00 RCU, wasting 1000.00 RCU)",
+          "WCU over-provisioned: 10.5% utilization (provisioned 10 WCU, avg rate 0.04 WCU, peak hour rate 2.74 WCU, wasting 9.98 WCU)"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 120.0,
+            "max": 9872.0,
+            "avg": 3776.788888888889,
+            "median": 3362.5,
+            "stdev": 2349.4822067114787,
+            "total": 2719288.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1000.0,
+            "max": 1000.0,
+            "avg": 1000.0,
+            "median": 1000.0,
+            "stdev": 0.0,
+            "total": 720000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 13.0,
+            "avg": 10.021189373897707,
+            "median": 10.0,
+            "stdev": 0.18375674839691297,
+            "total": 7215.256349206349,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.1046889730897592,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.1046889730897592,
+        "suggested_provisioned_rcu": 50,
+        "suggested_provisioned_wcu": 1,
+        "potential_savings_rcu": 950.0,
+        "potential_savings_wcu": 9.021189373897707,
+        "peak_rcu_per_second": 0.0,
+        "peak_wcu_per_second": 2.7422222222222223,
+        "consumed_rcu_per_second": 0.0,
+        "consumed_wcu_per_second": 0.043712834362139914,
+        "current_monthly_cost": 98.28991662698411,
+        "reduced_monthly_cost": 5.148,
+        "monthly_savings": 93.14191662698411,
+        "ondemand_monthly_cost": 3.3991100000000003,
+        "ondemand_monthly_savings": 94.8908066269841
+      }
+    ],
+    "consider_on_demand": [
+      {
+        "table_name": "API_Activity_Log (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 9.0,
+            "avg": 0.25,
+            "median": 0.0,
+            "stdev": 0.7317553723039473,
+            "total": 180.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 6.944444444444445e-06,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 6.944444444444445e-06,
+        "current_monthly_cost": 5.148,
+        "ondemand_monthly_cost": 0.00022500000000000002,
+        "monthly_savings": 5.147774999999999
+      },
+      {
+        "table_name": "RawFInanceArticlesIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "SpotcheckTeamsBetaIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "InsiderData (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 4.7736,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 4.7736
+      },
+      {
+        "table_name": "rapidAPITrackerIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.9359999999999999,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.9359999999999999
+      },
+      {
+        "table_name": "SEC-Filings (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "FinanceAuthorsMeta (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.02 RCU-months (0.1% of 25 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 1834.5,
+            "avg": 62.16597222222222,
+            "median": 0.0,
+            "stdev": 280.4895207181747,
+            "total": 44759.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 25.0,
+            "avg": 25.0,
+            "median": 25.0,
+            "stdev": 0.0,
+            "total": 18000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.000690733024691358,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.000690733024691358,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 4.68,
+        "ondemand_monthly_cost": 0.011189875,
+        "monthly_savings": 4.668810124999999
+      },
+      {
+        "table_name": "TickerInfoDetailsIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "UserPortfolioStageIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 91.0,
+            "avg": 0.2590277777777778,
+            "median": 0.0,
+            "stdev": 3.681219736376626,
+            "total": 186.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 168.0,
+            "avg": 0.7597222222222222,
+            "median": 0.0,
+            "stdev": 8.496537128574932,
+            "total": 547.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.25,
+            "avg": 1.0003472222222223,
+            "median": 1.0,
+            "stdev": 0.009316949906249124,
+            "total": 720.25,
+            "count": 720
+          },
+          "rcu_utilization": 7.195216049382716e-05,
+          "wcu_utilization": 0.00021096070037409848,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 7.195216049382716e-05,
+        "wcu_utilization": 0.00021096070037409848,
+        "current_monthly_cost": 0.5617625,
+        "ondemand_monthly_cost": 0.000730375,
+        "monthly_savings": 0.5610321250000001
+      },
+      {
+        "table_name": "AnalystRecommendationsIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 25 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 43.0,
+            "avg": 0.09513888888888888,
+            "median": 0.0,
+            "stdev": 1.7965865432499495,
+            "total": 68.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 25.0,
+            "avg": 25.0,
+            "median": 25.0,
+            "stdev": 0.0,
+            "total": 18000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 1.0570987654320987e-06,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 1.0570987654320987e-06,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 7.02,
+        "ondemand_monthly_cost": 1.7125e-05,
+        "monthly_savings": 7.019982874999999
+      },
+      {
+        "table_name": "Benzinga (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.4335999999999998,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.4335999999999998
+      },
+      {
+        "table_name": "FinanceArticlesIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.09 RCU-months (0.4% of 25 provisioned), 0.02 WCU-months (0.2% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 7033.0,
+            "avg": 323.98819444444445,
+            "median": 0.0,
+            "stdev": 1284.9005755627848,
+            "total": 233271.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 321.0,
+            "avg": 72.46944444444445,
+            "median": 54.5,
+            "stdev": 64.25097833230977,
+            "total": 52178.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 25.0,
+            "avg": 25.0,
+            "median": 25.0,
+            "stdev": 0.0,
+            "total": 18000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0035998688271604937,
+          "wcu_utilization": 0.00201304012345679,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0035998688271604937,
+        "wcu_utilization": 0.00201304012345679,
+        "current_monthly_cost": 7.02,
+        "ondemand_monthly_cost": 0.12354037500000001,
+        "monthly_savings": 6.896459624999999
+      },
+      {
+        "table_name": "API_Activity_LogIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "StockQuotes (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 20 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 11.232,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 11.232
+      },
+      {
+        "table_name": "SpotcheckUsers (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.07 RCU-months (1.4% of 5 provisioned), 0.02 WCU-months (0.4% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 132.0,
+            "max": 2935.0,
+            "avg": 269.72083333333336,
+            "median": 163.0,
+            "stdev": 514.8196463538521,
+            "total": 194199.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 2113.0,
+            "avg": 81.98611111111111,
+            "median": 0.0,
+            "stdev": 383.9864498744974,
+            "total": 59030.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 17.375,
+            "avg": 5.404249889770723,
+            "median": 5.0,
+            "stdev": 1.8490107729190282,
+            "total": 3891.0599206349198,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 12.5,
+            "avg": 5.202598104056437,
+            "median": 5.0,
+            "stdev": 0.9185307686353732,
+            "total": 3745.870634920634,
+            "count": 720
+          },
+          "rcu_utilization": 0.01386361756615261,
+          "wcu_utilization": 0.0043774128421201165,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.01386361756615261,
+        "wcu_utilization": 0.0043774128421201165,
+        "current_monthly_cost": 2.940653702380952,
+        "ondemand_monthly_cost": 0.12233725000000001,
+        "monthly_savings": 2.8183164523809516
+      },
+      {
+        "table_name": "SpotcheckAPIVars (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.07 RCU-months (1.4% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 62.0,
+            "max": 1481.0,
+            "avg": 247.7763888888889,
+            "median": 186.5,
+            "stdev": 220.01733241438382,
+            "total": 178399.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 16.0,
+            "avg": 1.2013888888888888,
+            "median": 0.0,
+            "stdev": 2.0193082619798335,
+            "total": 865.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.875,
+            "avg": 5.001215277777778,
+            "median": 5.0,
+            "stdev": 0.032609324671871935,
+            "total": 3600.875,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.01376201000528421,
+          "wcu_utilization": 6.674382716049382e-05,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.01376201000528421,
+        "wcu_utilization": 6.674382716049382e-05,
+        "current_monthly_cost": 2.80811375,
+        "ondemand_monthly_cost": 0.045681,
+        "monthly_savings": 2.76243275
+      },
+      {
+        "table_name": "SpotcheckAuthors (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "ZoomEventsIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 114
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 114
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 3.0,
+            "avg": 1.0175438596491229,
+            "median": 1.0,
+            "stdev": 0.1873171623163388,
+            "total": 116.0,
+            "count": 114
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 3.0,
+            "avg": 1.0175438596491229,
+            "median": 1.0,
+            "stdev": 0.1873171623163388,
+            "total": 116.0,
+            "count": 114
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5714526315789473,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5714526315789473
+      },
+      {
+        "table_name": "UserPortfolioIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 2.5,
+            "avg": 0.014545454545454545,
+            "median": 0.0,
+            "stdev": 0.1648026710086921,
+            "total": 4.0,
+            "count": 275
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 275
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 3.6666666666666665,
+            "avg": 1.0096969696969698,
+            "median": 1.0,
+            "stdev": 0.16080605044147392,
+            "total": 277.66666666666663,
+            "count": 275
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 3.6666666666666665,
+            "avg": 1.0096969696969698,
+            "median": 1.0,
+            "stdev": 0.16080605044147392,
+            "total": 277.66666666666663,
+            "count": 275
+          },
+          "rcu_utilization": 4.001600640256102e-06,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 4.001600640256102e-06,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5670458181818182,
+        "ondemand_monthly_cost": 1e-06,
+        "monthly_savings": 0.5670448181818182
+      },
+      {
+        "table_name": "StockQuotesIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 20 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 11.232,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 11.232
+      },
+      {
+        "table_name": "rapidAPITracker (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "MetabaseDataBackUpIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 5.616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 5.616
+      },
+      {
+        "table_name": "FinanceArticlesIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.02 WCU-months (0.2% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 321.0,
+            "avg": 70.82777777777778,
+            "median": 53.5,
+            "stdev": 62.690052009263184,
+            "total": 50996.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0019674382716049384,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0019674382716049384,
+        "current_monthly_cost": 5.616,
+        "ondemand_monthly_cost": 0.06374500000000001,
+        "monthly_savings": 5.552255
+      },
+      {
+        "table_name": "FlyDataStream (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 3.276,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 3.276
+      },
+      {
+        "table_name": "testStockQuotesIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "SpotcheckTeamsBeta (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 50 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 4284.0,
+            "avg": 10.4125,
+            "median": 0.0,
+            "stdev": 189.17271026251845,
+            "total": 7497.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 50.0,
+            "max": 50.0,
+            "avg": 50.0,
+            "median": 50.0,
+            "stdev": 0.0,
+            "total": 36000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "rcu_utilization": 5.784722222222222e-05,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 5.784722222222222e-05,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 14.04,
+        "ondemand_monthly_cost": 0.0018742499999999998,
+        "monthly_savings": 14.038125749999999
+      },
+      {
+        "table_name": "AnalystRecommendations (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.20 RCU-months (0.7% of 28 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 17205.5,
+            "avg": 716.8958333333334,
+            "median": 0.0,
+            "stdev": 3440.5017038988076,
+            "total": 516165.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 136.42857142857142,
+            "avg": 27.719717813051147,
+            "median": 25.0,
+            "stdev": 13.426423248714261,
+            "total": 19958.196825396826,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.007183973979263325,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.007183973979263325,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 7.274565587301587,
+        "ondemand_monthly_cost": 0.12904125,
+        "monthly_savings": 7.145524337301587
+      },
+      {
+        "table_name": "FinanceAuthorsAndAnalystsIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "AnalystRecommendationsIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.07 RCU-months (0.3% of 25 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 2918.0,
+            "avg": 243.16666666666666,
+            "median": 0.0,
+            "stdev": 807.0532432331053,
+            "total": 175080.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 30.142857142857142,
+            "avg": 25.020039682539682,
+            "median": 25.0,
+            "stdev": 0.31096597343402804,
+            "total": 18014.42857142857,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.002699687816379992,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.002699687816379992,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 7.021875714285714,
+        "ondemand_monthly_cost": 0.043769999999999996,
+        "monthly_savings": 6.9781057142857135
+      },
+      {
+        "table_name": "SpotcheckAPIVarsIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 2.0,
+            "avg": 0.011111111111111112,
+            "median": 0.0,
+            "stdev": 0.1487598764786591,
+            "total": 8.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 13.0,
+            "avg": 0.5472222222222223,
+            "median": 0.0,
+            "stdev": 2.599452826890175,
+            "total": 394.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 6.17283950617284e-07,
+          "wcu_utilization": 3.0401234567901238e-05,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 6.17283950617284e-07,
+        "wcu_utilization": 3.0401234567901238e-05,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0004945,
+        "monthly_savings": 2.8075055
+      },
+      {
+        "table_name": "PoliticalSpotcheckTopics (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "MoneyControl (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.4335999999999998,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.4335999999999998
+      },
+      {
+        "table_name": "SeekingAlphaData (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.4335999999999998,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.4335999999999998
+      },
+      {
+        "table_name": "rapidAPITrackerIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.9359999999999999,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.9359999999999999
+      },
+      {
+        "table_name": "Volume_per_Source_Monitoring (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "PoliticalSpotcheckSources (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "SpotcheckUsersIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "FinanceAuthorsAndAnalysts (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "IEX_CacheIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 25 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 25.0,
+            "avg": 25.0,
+            "median": 25.0,
+            "stdev": 0.0,
+            "total": 18000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 4.68,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 4.68
+      },
+      {
+        "table_name": "IEX_CacheIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 25 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 30.5,
+            "avg": 0.2076388888888889,
+            "median": 0.0,
+            "stdev": 1.5928421192460924,
+            "total": 149.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 25.0,
+            "avg": 25.0,
+            "median": 25.0,
+            "stdev": 0.0,
+            "total": 18000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 2.307098765432099e-06,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 2.307098765432099e-06,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 4.68,
+        "ondemand_monthly_cost": 3.7375e-05,
+        "monthly_savings": 4.679962625
+      },
+      {
+        "table_name": "lexisStories (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "SpotcheckTeams (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "StockQuotesIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.08 RCU-months (0.4% of 20 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 7121.5,
+            "avg": 296.66875,
+            "median": 0.0,
+            "stdev": 1423.7624261446697,
+            "total": 213601.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 20.0,
+            "max": 39.0,
+            "avg": 20.441405974426807,
+            "median": 20.0,
+            "stdev": 2.204960044732736,
+            "total": 14717.812301587302,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.004031424561216949,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.004031424561216949,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 11.273315599206349,
+        "ondemand_monthly_cost": 0.053400375,
+        "monthly_savings": 11.219915224206348
+      },
+      {
+        "table_name": "SpotcheckAPIVarsIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.1% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 181.0,
+            "avg": 14.6125,
+            "median": 7.0,
+            "stdev": 18.82668878771088,
+            "total": 10521.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 11.0,
+            "avg": 0.4638888888888889,
+            "median": 0.0,
+            "stdev": 2.1997158468380578,
+            "total": 334.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0008118055555555555,
+          "wcu_utilization": 2.577160493827161e-05,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0008118055555555555,
+        "wcu_utilization": 2.577160493827161e-05,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0030477499999999997,
+        "monthly_savings": 2.80495225
+      },
+      {
+        "table_name": "SpotcheckUsersIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "FinanceStocksIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "FinanceStocks (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "API_Activity_Tracker (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.4335999999999998,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.4335999999999998
+      },
+      {
+        "table_name": "testStockOHLCVIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.01 WCU-months (0.1% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 6.5,
+            "avg": 0.009027777777777777,
+            "median": 0.0,
+            "stdev": 0.2422406975624772,
+            "total": 6.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 15200.0,
+            "avg": 21.11111111111111,
+            "median": 0.0,
+            "stdev": 566.4705542999467,
+            "total": 15200.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 100.0,
+            "avg": 5.336458333333334,
+            "median": 1.0,
+            "stdev": 20.191264014807164,
+            "total": 3842.25,
+            "count": 720
+          },
+          "rcu_utilization": 2.507716049382716e-06,
+          "wcu_utilization": 0.001098893154329422,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 2.507716049382716e-06,
+        "wcu_utilization": 0.001098893154329422,
+        "current_monthly_cost": 2.5910625,
+        "ondemand_monthly_cost": 0.019001625000000005,
+        "monthly_savings": 2.572060875
+      },
+      {
+        "table_name": "FinanceArticleSummaryIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 3.0,
+            "avg": 0.015277777777777777,
+            "median": 0.0,
+            "stdev": 0.20707897764509434,
+            "total": 11.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 2.1219135802469135e-07,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 2.1219135802469135e-07,
+        "current_monthly_cost": 10.296,
+        "ondemand_monthly_cost": 1.375e-05,
+        "monthly_savings": 10.295986249999999
+      },
+      {
+        "table_name": "API_Activity_LogIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "SpotcheckAPIUsersIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 42.5,
+            "avg": 4.136805555555555,
+            "median": 0.5,
+            "stdev": 6.920296754228781,
+            "total": 2978.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0002298225308641975,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0002298225308641975,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.000744625,
+        "monthly_savings": 2.807255375
+      },
+      {
+        "table_name": "SEC-FilingsIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "IEX_beta_usage (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "FinanceArticles (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.36 RCU-months (1.4% of 25 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 170.5,
+            "max": 6784.5,
+            "avg": 1279.7194444444444,
+            "median": 1176.0,
+            "stdev": 661.0522324313507,
+            "total": 921398.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 25.0,
+            "avg": 25.0,
+            "median": 25.0,
+            "stdev": 0.0,
+            "total": 18000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.014219104938271604,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.014219104938271604,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 7.02,
+        "ondemand_monthly_cost": 0.23034949999999998,
+        "monthly_savings": 6.7896505
+      },
+      {
+        "table_name": "StockNewsCounter (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "IEX_Cache (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 25 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 28.0,
+            "avg": 0.7444444444444445,
+            "median": 0.0,
+            "stdev": 2.440096722181138,
+            "total": 536.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 25.0,
+            "max": 25.0,
+            "avg": 25.0,
+            "median": 25.0,
+            "stdev": 0.0,
+            "total": 18000.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 8.271604938271606e-06,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 8.271604938271606e-06,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 4.68,
+        "ondemand_monthly_cost": 0.000134,
+        "monthly_savings": 4.679866
+      },
+      {
+        "table_name": "NobiasCollegeInfoIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "NobiasCollegeInfo (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 0.5616,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 0.5616
+      },
+      {
+        "table_name": "FinanceArticleSummaryIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 3.0,
+            "avg": 0.024305555555555556,
+            "median": 0.0,
+            "stdev": 0.1820324627461603,
+            "total": 17.5,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 3.0,
+            "avg": 0.015277777777777777,
+            "median": 0.0,
+            "stdev": 0.20707897764509434,
+            "total": 11.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 10.0,
+            "max": 10.0,
+            "avg": 10.0,
+            "median": 10.0,
+            "stdev": 0.0,
+            "total": 7200.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 20.0,
+            "max": 20.0,
+            "avg": 20.0,
+            "median": 20.0,
+            "stdev": 0.0,
+            "total": 14400.0,
+            "count": 720
+          },
+          "rcu_utilization": 6.751543209876544e-07,
+          "wcu_utilization": 2.1219135802469135e-07,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 6.751543209876544e-07,
+        "wcu_utilization": 2.1219135802469135e-07,
+        "current_monthly_cost": 10.296,
+        "ondemand_monthly_cost": 1.8125e-05,
+        "monthly_savings": 10.295981874999999
+      },
+      {
+        "table_name": "SpotcheckAuthorsIndia (ap-south-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      },
+      {
+        "table_name": "MoneyControl (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 1.0,
+            "max": 1.0,
+            "avg": 1.0,
+            "median": 1.0,
+            "stdev": 0.0,
+            "total": 720.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.4335999999999998,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.4335999999999998
+      },
+      {
+        "table_name": "SpotcheckAPIUsersIndia (us-east-1)",
+        "billing_mode": "PROVISIONED",
+        "recommendation": "CONSIDER_ON_DEMAND",
+        "reasons": [
+          "Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective"
+        ],
+        "stats": {
+          "consumed_rcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "consumed_wcu": {
+            "min": 0.0,
+            "max": 0.0,
+            "avg": 0.0,
+            "median": 0.0,
+            "stdev": 0.0,
+            "total": 0.0,
+            "count": 720
+          },
+          "provisioned_rcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "provisioned_wcu": {
+            "min": 5.0,
+            "max": 5.0,
+            "avg": 5.0,
+            "median": 5.0,
+            "stdev": 0.0,
+            "total": 3600.0,
+            "count": 720
+          },
+          "rcu_utilization": 0.0,
+          "wcu_utilization": 0.0,
+          "period_seconds": 3600
+        },
+        "rcu_utilization": 0.0,
+        "wcu_utilization": 0.0,
+        "current_monthly_cost": 2.808,
+        "ondemand_monthly_cost": 0.0,
+        "monthly_savings": 2.808
+      }
+    ]
+  },
+  "unknown": [
+    {
+      "table_name": "nobias-tfstate-notification-stage (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-integration-stage (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "DemoUsersIndiaStage (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "sec-ingestion-completion (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-infra-parse-pdf (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "FinvuEventsIndiaStage (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "NotificationTemplateStage (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-ecscron-us-prod (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "TransactionSyncLog (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-integration-prod (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "StripePaymentEventUsStage (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-tickers-us-prod (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "tempStockQuotesIndia (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-terraform-states-us (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "UPIPaymentIndiaStage (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "MFCentralEventsIndiaStage (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "UsersUpdateAllocationLogsIndiaStage (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-notificationsystem (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "DigioEventsIndia (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "UsersUpdateAllocationLogsIndiaProd (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "ZoomEventsStageIndia (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-notification-prod (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-core (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "StripePaymentEventUsProd (us-east-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "Created after September"
+    },
+    {
+      "table_name": "BankTransactionIndiaTempStage (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "testTableForKomal (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "NotificationTemplate (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "sec-calculated-exports (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "TransactionSyncLogStage (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "FinvuEventsIndia (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "nobias-tfstate-ecscron-us-stage (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "DigioEventsIndiaStage (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "NobiasConfigIndia (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "NobiasQuotesIndia (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "sec-daily-exports (us-east-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "NotificationLogsIndia (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "NotificationLogsIndiaStage (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "StockOHLCVDataIndia (us-east-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "UPIPaymentIndia (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "StockOHLCVDataIndia (ap-south-1)",
+      "billing_mode": "PROVISIONED",
+      "reason": "No CloudWatch metrics for September"
+    },
+    {
+      "table_name": "MFCentralEventsIndia (ap-south-1)",
+      "billing_mode": "PAY_PER_REQUEST",
+      "reason": "No CloudWatch metrics for September"
+    }
+  ]
+}

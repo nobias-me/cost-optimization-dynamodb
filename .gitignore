@@ -1,0 +1,45 @@
+# Sensitive AWS data
+raw_cur/*.csv
+raw_cur/*.csv.gz
+raw_table_info/*.json
+raw_inventory/*.json
+raw_backup_info/*_backups_list.json
+raw_backup_info/*_pitr.json
+raw_costs/*.csv
+raw_usage_info/*.json
+raw_usage_info/download_summary.json
+
+# Keep scripts and structure
+!raw_cur/sample_header.csv
+!raw_table_info/collect_table_info.sh
+!raw_inventory/get_table_details.sh
+!raw_inventory/parse_dynamodb_raw.py
+!raw_backup_info/collect_backup_info.sh
+!raw_usage_info/download_usage_metrics.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak

@@ -1,0 +1,100 @@
+============================================================================================================================================
+DYNAMODB BACKUP COST ANALYSIS
+============================================================================================================================================
+
+ON-DEMAND BACKUPS
+============================================================================================================================================
+Table Name                          Creation Date                     Size (GB)    Monthly Cost Region         
+--------------------------------------------------------------------------------------------------------------------------------------------
+SpotcheckUsers                      2022-01-09 22:47                       0.00 $          0.00 us-east-1      
+FinanceAuthors                      2021-08-12 11:47                       0.05 $          0.00 us-east-1      
+FinanceArticles                     2021-06-17 14:43                      73.54 $          7.35 us-east-1      
+FinanceAuthors                      2021-06-16 16:55                       0.08 $          0.01 us-east-1      
+FinanceAuthors                      2021-06-16 12:57                       0.08 $          0.01 us-east-1      
+FinanceArticles                     2021-05-22 12:19                      70.67 $          7.07 us-east-1      
+Benzinga                            2021-04-08 17:07                       0.04 $          0.00 us-east-1      
+Benzinga                            2021-03-01 20:11                       0.04 $          0.00 us-east-1      
+Benzinga                            2021-02-12 14:37                       0.04 $          0.00 us-east-1      
+FinanceArticles                     2021-02-09 19:53                      57.99 $          5.80 us-east-1      
+FinanceAuthorsAndAnalysts           2021-02-09 12:16                       0.06 $          0.01 us-east-1      
+FinanceStocks                       2021-01-12 16:32                       0.15 $          0.02 us-east-1      
+FinanceStocks                       2021-01-01 20:47                       0.15 $          0.01 us-east-1      
+FinanceArticles                     2020-12-23 16:26                      52.67 $          5.27 us-east-1      
+FinanceArticles                     2020-12-19 19:09                      52.35 $          5.23 us-east-1      
+FinanceArticles                     2020-12-14 16:38                      51.80 $          5.18 us-east-1      
+FinanceStocks                       2020-12-02 18:27                       0.07 $          0.01 us-east-1      
+FinanceArticles                     2020-11-16 19:49                      48.60 $          4.86 us-east-1      
+FinanceArticles                     2020-09-22 15:53                      43.85 $          4.38 us-east-1      
+FinanceAuthorsTest                  2020-09-09 12:26                       0.04 $          0.00 us-east-1      
+FinanceAuthorsTemp                  2020-09-09 12:25                       0.03 $          0.00 us-east-1      
+Benzinga                            2020-08-26 15:03                       0.04 $          0.00 us-east-1      
+Benzinga                            2020-08-25 17:55                       0.06 $          0.01 us-east-1      
+FinanceStocks                       2020-08-23 18:14                       0.04 $          0.00 us-east-1      
+FinanceArticles                     2020-07-21 16:36                      37.75 $          3.78 us-east-1      
+FinanceArticles                     2020-07-13 19:37                      37.10 $          3.71 us-east-1      
+FinanceAuthors                      2020-05-29 22:20                       0.02 $          0.00 us-east-1      
+FinanceArticles                     2020-05-29 16:36                      27.21 $          2.72 us-east-1      
+--------------------------------------------------------------------------------------------------------------------------------------------
+TOTAL (28 backups)                                                       554.51 $         55.45
+
+============================================================================================================================================
+BACKUP COSTS BY TABLE
+============================================================================================================================================
+Table Name                                       # Backups    Total Size (GB)    Monthly Cost
+--------------------------------------------------------------------------------------------------------------------------------------------
+FinanceArticles                                         11             553.52 $         55.35
+FinanceStocks                                            4               0.41 $          0.04
+Benzinga                                                 5               0.23 $          0.02
+FinanceAuthors                                           4               0.22 $          0.02
+FinanceAuthorsAndAnalysts                                1               0.06 $          0.01
+FinanceAuthorsTest                                       1               0.04 $          0.00
+FinanceAuthorsTemp                                       1               0.03 $          0.00
+SpotcheckUsers                                           1               0.00 $          0.00
+
+============================================================================================================================================
+BACKUP AGE ANALYSIS
+============================================================================================================================================
+Age                     # Backups    Total Size (GB)    Monthly Cost
+--------------------------------------------------------------------------------------------------------------------------------------------
+2+ years                       28             554.51 $         55.45
+
+============================================================================================================================================
+POINT-IN-TIME RECOVERY (PITR) STATUS
+============================================================================================================================================
+Table Name                                    Region          Earliest Restore              
+--------------------------------------------------------------------------------------------------------------------------------------------
+API_Activity_Tracker                          us-east-1       2025-09-11 10:15              
+AnalystRecommendations                        us-east-1       2025-09-11 10:15              
+Benzinga                                      us-east-1       2025-09-11 10:15              
+FinanceAuthorsMeta                            us-east-1       2025-09-11 10:15              
+FinanceStocks                                 us-east-1       2025-09-11 10:15              
+FinanceStocksMeta                             us-east-1       2025-09-11 10:15              
+SpotcheckTeamsBeta                            us-east-1       2025-09-11 10:15              
+SpotcheckUsers                                us-east-1       2025-09-11 10:15              
+sec-daily-exports                             us-east-1       2025-09-11 10:15              
+sec-ingestion-completion                      us-east-1       2025-09-11 10:15              
+
+Total tables with PITR enabled: 10
+PITR cost: ~$0.20/GB-month (depends on table size and change rate)
+
+============================================================================================================================================
+SUMMARY & RECOMMENDATIONS
+============================================================================================================================================
+
+Total on-demand backup cost: $55.45/month
+Total backup storage: 554.51 GB
+Number of backups: 28
+
+Old backups (>1 year): 28 backups, 554.51 GB, $55.45/month
+Potential savings by deleting old backups: $55.45/month
+
+Recommendations:
+1. Review backup retention policy - do you need backups from 2020-2022?
+2. Delete old backups that are no longer needed
+3. Set up AWS Backup with lifecycle policies to auto-delete old backups
+4. Consider using PITR instead of on-demand backups for active tables
+
+To delete a backup:
+  aws dynamodb delete-backup --backup-arn <backup-arn> --region <region>
+
+============================================================================================================================================

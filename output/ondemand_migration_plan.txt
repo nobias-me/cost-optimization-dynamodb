@@ -1,0 +1,453 @@
+================================================================================
+DynamoDB On-Demand Migration Plan
+================================================================================
+
+Total tables to migrate: 80
+Total monthly savings: $384.90
+Total yearly savings: $4618.74
+
+--------------------------------------------------------------------------------
+No usage, wasting money: 10 tables
+--------------------------------------------------------------------------------
+
+  • FinvuEventsIndia (ap-south-1)
+    Current: $8.42/month
+    On-demand: $0.00/month
+    💰 Savings: $8.42/month
+
+  • StockOHLCVDataIndia (us-east-1)
+    Current: $5.62/month
+    On-demand: $0.00/month
+    💰 Savings: $5.62/month
+
+  • StockOHLCVDataIndia (ap-south-1)
+    Current: $5.62/month
+    On-demand: $0.00/month
+    💰 Savings: $5.62/month
+
+  • DemoUsersIndiaStage (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • FinvuEventsIndiaStage (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • NotificationTemplateStage (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • DigioEventsIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • NotificationTemplate (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • DigioEventsIndiaStage (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • NobiasQuotesIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+Subtotal savings for this category: $23.59/month ($283.05/year)
+
+--------------------------------------------------------------------------------
+Over-provisioned, on-demand cheaper: 7 tables
+--------------------------------------------------------------------------------
+
+  • RawFinanceArticlesIndia (us-east-1)
+    Current: $98.29/month
+    On-demand: $3.40/month
+    💰 Savings: $94.89/month
+
+  • FinanceStocksMeta (us-east-1)
+    Current: $16.30/month
+    On-demand: $1.19/month
+    💰 Savings: $15.10/month
+
+  • FinanceStocksMetaIndia (us-east-1)
+    Current: $12.45/month
+    On-demand: $2.33/month
+    💰 Savings: $10.12/month
+
+  • FinanceStocksMetaIndia (ap-south-1)
+    Current: $11.45/month
+    On-demand: $1.47/month
+    💰 Savings: $9.98/month
+
+  • FinanceAuthorsMetaIndia (us-east-1)
+    Current: $7.48/month
+    On-demand: $2.47/month
+    💰 Savings: $5.01/month
+
+  • FinanceAuthorsMetaIndia (ap-south-1)
+    Current: $5.36/month
+    On-demand: $1.28/month
+    💰 Savings: $4.09/month
+
+  • RawFinanceArticles (us-east-1)
+    Current: $4.98/month
+    On-demand: $3.52/month
+    💰 Savings: $1.46/month
+
+Subtotal savings for this category: $140.66/month ($1687.90/year)
+
+--------------------------------------------------------------------------------
+Very low usage: 63 tables
+--------------------------------------------------------------------------------
+
+  • SpotcheckTeamsBeta (us-east-1)
+    Current: $14.04/month
+    On-demand: $0.00/month
+    💰 Savings: $14.04/month
+
+  • StockQuotes (us-east-1)
+    Current: $11.23/month
+    On-demand: $0.00/month
+    💰 Savings: $11.23/month
+
+  • StockQuotesIndia (ap-south-1)
+    Current: $11.23/month
+    On-demand: $0.00/month
+    💰 Savings: $11.23/month
+
+  • StockQuotesIndia (us-east-1)
+    Current: $11.27/month
+    On-demand: $0.05/month
+    💰 Savings: $11.22/month
+
+  • FinanceArticleSummaryIndia (us-east-1)
+    Current: $10.30/month
+    On-demand: $0.00/month
+    💰 Savings: $10.30/month
+
+  • FinanceArticleSummaryIndia (ap-south-1)
+    Current: $10.30/month
+    On-demand: $0.00/month
+    💰 Savings: $10.30/month
+
+  • AnalystRecommendations (us-east-1)
+    Current: $7.27/month
+    On-demand: $0.13/month
+    💰 Savings: $7.15/month
+
+  • AnalystRecommendationsIndia (ap-south-1)
+    Current: $7.02/month
+    On-demand: $0.00/month
+    💰 Savings: $7.02/month
+
+  • AnalystRecommendationsIndia (us-east-1)
+    Current: $7.02/month
+    On-demand: $0.04/month
+    💰 Savings: $6.98/month
+
+  • FinanceArticlesIndia (us-east-1)
+    Current: $7.02/month
+    On-demand: $0.12/month
+    💰 Savings: $6.90/month
+
+  • FinanceArticles (us-east-1)
+    Current: $7.02/month
+    On-demand: $0.23/month
+    💰 Savings: $6.79/month
+
+  • MetabaseDataBackUpIndia (ap-south-1)
+    Current: $5.62/month
+    On-demand: $0.00/month
+    💰 Savings: $5.62/month
+
+  • FinanceArticlesIndia (ap-south-1)
+    Current: $5.62/month
+    On-demand: $0.06/month
+    💰 Savings: $5.55/month
+
+  • API_Activity_Log (us-east-1)
+    Current: $5.15/month
+    On-demand: $0.00/month
+    💰 Savings: $5.15/month
+
+  • InsiderData (us-east-1)
+    Current: $4.77/month
+    On-demand: $0.00/month
+    💰 Savings: $4.77/month
+
+  • IEX_CacheIndia (us-east-1)
+    Current: $4.68/month
+    On-demand: $0.00/month
+    💰 Savings: $4.68/month
+
+  • IEX_CacheIndia (ap-south-1)
+    Current: $4.68/month
+    On-demand: $0.00/month
+    💰 Savings: $4.68/month
+
+  • IEX_Cache (us-east-1)
+    Current: $4.68/month
+    On-demand: $0.00/month
+    💰 Savings: $4.68/month
+
+  • FinanceAuthorsMeta (us-east-1)
+    Current: $4.68/month
+    On-demand: $0.01/month
+    💰 Savings: $4.67/month
+
+  • FlyDataStream (us-east-1)
+    Current: $3.28/month
+    On-demand: $0.00/month
+    💰 Savings: $3.28/month
+
+  • SpotcheckUsers (us-east-1)
+    Current: $2.94/month
+    On-demand: $0.12/month
+    💰 Savings: $2.82/month
+
+  • SEC-Filings (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckAuthors (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • rapidAPITracker (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • PoliticalSpotcheckTopics (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • PoliticalSpotcheckSources (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckUsersIndia (ap-south-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • lexisStories (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckTeams (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckUsersIndia (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • StockNewsCounter (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckAuthorsIndia (ap-south-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckAPIUsersIndia (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckAPIVarsIndia (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckAPIUsersIndia (ap-south-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckAPIVarsIndia (ap-south-1)
+    Current: $2.81/month
+    On-demand: $0.00/month
+    💰 Savings: $2.80/month
+
+  • SpotcheckAPIVars (us-east-1)
+    Current: $2.81/month
+    On-demand: $0.05/month
+    💰 Savings: $2.76/month
+
+  • testStockOHLCVIndia (ap-south-1)
+    Current: $2.59/month
+    On-demand: $0.02/month
+    💰 Savings: $2.57/month
+
+  • Benzinga (us-east-1)
+    Current: $2.43/month
+    On-demand: $0.00/month
+    💰 Savings: $2.43/month
+
+  • MoneyControl (ap-south-1)
+    Current: $2.43/month
+    On-demand: $0.00/month
+    💰 Savings: $2.43/month
+
+  • SeekingAlphaData (us-east-1)
+    Current: $2.43/month
+    On-demand: $0.00/month
+    💰 Savings: $2.43/month
+
+  • API_Activity_Tracker (us-east-1)
+    Current: $2.43/month
+    On-demand: $0.00/month
+    💰 Savings: $2.43/month
+
+  • MoneyControl (us-east-1)
+    Current: $2.43/month
+    On-demand: $0.00/month
+    💰 Savings: $2.43/month
+
+  • rapidAPITrackerIndia (us-east-1)
+    Current: $0.94/month
+    On-demand: $0.00/month
+    💰 Savings: $0.94/month
+
+  • rapidAPITrackerIndia (ap-south-1)
+    Current: $0.94/month
+    On-demand: $0.00/month
+    💰 Savings: $0.94/month
+
+  • ZoomEventsIndia (ap-south-1)
+    Current: $0.57/month
+    On-demand: $0.00/month
+    💰 Savings: $0.57/month
+
+  • UserPortfolioIndia (ap-south-1)
+    Current: $0.57/month
+    On-demand: $0.00/month
+    💰 Savings: $0.57/month
+
+  • RawFInanceArticlesIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • SpotcheckTeamsBetaIndia (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • TickerInfoDetailsIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • API_Activity_LogIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • testStockQuotesIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • FinanceAuthorsAndAnalystsIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • Volume_per_Source_Monitoring (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • FinanceAuthorsAndAnalysts (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • FinanceStocksIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • FinanceStocks (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • API_Activity_LogIndia (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • SEC-FilingsIndia (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • IEX_beta_usage (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • NobiasCollegeInfoIndia (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • NobiasCollegeInfo (us-east-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+  • UserPortfolioStageIndia (ap-south-1)
+    Current: $0.56/month
+    On-demand: $0.00/month
+    💰 Savings: $0.56/month
+
+Subtotal savings for this category: $220.65/month ($2647.80/year)
+
+================================================================================
+EXCLUDED TABLES (Keep Provisioned)
+================================================================================
+
+  • RawFinanceArticlesIndiaTest (us-east-1)
+    Reason: On-demand would cost $45.49/month MORE
+    Current: $73.94/month (157 WCU provisioned)
+    On-demand would be: $119.43/month
+    Peak usage: 428.93 WCU (2.7x provisioned capacity)
+    Recommendation: Keep provisioned or reduce capacity carefully
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Review this migration plan carefully
+
+2. Test the migration script in dry-run mode:
+   ./switch_to_ondemand.sh
+
+3. When ready, apply the changes:
+   ./switch_to_ondemand.sh --apply
+
+4. Monitor the tables after migration to ensure no issues
+
+NOTE: The script will automatically skip RawFinanceArticlesIndiaTest
+      and only migrate the 80 tables where on-demand saves money.

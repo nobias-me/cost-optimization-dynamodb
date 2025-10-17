@@ -1,0 +1,132 @@
+============================================================================================================================================
+DYNAMODB COST ESTIMATION FROM TABLE INVENTORY
+============================================================================================================================================
+
+Found 118 table files in raw_table_info/
+Processing...
+
+============================================================================================================================================
+TOP 25 TABLES BY ESTIMATED COST
+============================================================================================================================================
+Table Name                                    Region       Mode            RCU    WCU   Size(GB)        Est.Cost
+--------------------------------------------------------------------------------------------------------------------------------------------
+RawFinanceArticlesIndiaTest                   us-east-1    Provisioned       5     10     723.89 $        179.94
+FinanceArticlesIndia                          ap-south-1   Provisioned     635     90       5.31 $        117.22
+RawFinanceArticlesIndia                       us-east-1    Provisioned    1005     20      56.67 $        112.78
+FinanceArticles                               us-east-1    Provisioned     275     80     181.16 $        103.10
+FinanceArticlesIndia                          us-east-1    Provisioned     215     90       5.31 $         63.11
+RawFinanceArticles                            us-east-1    Provisioned       2     20     152.06 $         41.44
+AnalystRecommendationsIndia                   ap-south-1   Provisioned      85     40       0.02 $         30.79
+AnalystRecommendations                        us-east-1    Provisioned      85     40       0.13 $         27.05
+AnalystRecommendationsIndia                   us-east-1    Provisioned      85     40       0.02 $         27.05
+MoneyControl                                  ap-south-1   Provisioned       7     35       0.00 $         19.66
+MoneyControl                                  us-east-1    Provisioned       7     35       0.00 $         17.27
+Benzinga                                      us-east-1    Provisioned       7     35       0.07 $         17.27
+FinanceStocksMeta                             us-east-1    Provisioned      50     20       0.10 $         14.24
+SpotcheckTeamsBeta                            us-east-1    Provisioned      50     20       0.00 $         14.24
+StockQuotesIndia                              ap-south-1   Provisioned      20     20       0.05 $         12.96
+FinanceArticleSummaryIndia                    ap-south-1   Provisioned      10     20       0.00 $         11.88
+StockQuotesIndia                              us-east-1    Provisioned      20     20       0.05 $         11.39
+StockQuotes                                   us-east-1    Provisioned      20     20       0.40 $         11.39
+FinanceAuthorsMetaIndia                       ap-south-1   Provisioned      50     10       0.03 $         10.80
+FinanceStocksMetaIndia                        ap-south-1   Provisioned      50     10       0.03 $         10.80
+FinanceArticleSummaryIndia                    us-east-1    Provisioned      10     20       0.00 $         10.44
+FinvuEventsIndia                              ap-south-1   Provisioned      16     16       0.02 $         10.37
+FinanceAuthorsMeta                            us-east-1    Provisioned      50     10       0.08 $          9.49
+FinanceAuthorsMetaIndia                       us-east-1    Provisioned      50     10       0.03 $          9.49
+FinanceStocksMetaIndia                        us-east-1    Provisioned      50     10       0.03 $          9.49
+
+============================================================================================================================================
+HIGH CAPACITY TABLES (>100 RCU or WCU)
+============================================================================================================================================
+Table Name                                    Region        Table RCU  Table WCU    GSI RCU    GSI WCU      Total Cost
+--------------------------------------------------------------------------------------------------------------------------------------------
+FinanceArticlesIndia                          ap-south-1           10         10        625         80 $        117.22
+RawFinanceArticlesIndia                       us-east-1          1000         10          5         10 $        112.78
+FinanceArticles                               us-east-1            25         10        250         70 $        103.10
+FinanceArticlesIndia                          us-east-1            25         10        190         80 $         63.11
+
+============================================================================================================================================
+LARGE TABLES BY STORAGE (>10 GB)
+============================================================================================================================================
+Table Name                                    Region       Mode            Size (GB)           Items    Storage Cost
+--------------------------------------------------------------------------------------------------------------------------------------------
+RawFinanceArticlesIndiaTest                   us-east-1    Provisioned        723.89      41,954,609 $        174.72
+FinanceArticles                               us-east-1    Provisioned        181.16      24,374,880 $         39.04
+RawFinanceArticles                            us-east-1    Provisioned        152.06      11,578,488 $         31.76
+RawFinanceArticlesIndia                       us-east-1    Provisioned         56.67       5,482,030 $          7.92
+
+============================================================================================================================================
+ESTIMATED COSTS BY REGION
+============================================================================================================================================
+
+US-EAST-1:
+  Tables: 60
+  Total RCU (Table): 1525
+  Total WCU (Table): 340
+  Total RCU (GSI): 641
+  Total WCU (GSI): 313
+  Total Storage: 1129.78 GB
+  Capacity Cost: $515.40/month
+  Storage Cost: $253.45/month
+  Total Cost: $768.85/month
+
+AP-SOUTH-1:
+  Tables: 58
+  Total RCU (Table): 256
+  Total WCU (Table): 171
+  Total RCU (GSI): 722
+  Total WCU (GSI): 151
+  Total Storage: 9.54 GB
+  Capacity Cost: $279.61/month
+  Storage Cost: $0.00/month
+  Total Cost: $279.61/month
+
+============================================================================================================================================
+OVERALL SUMMARY
+============================================================================================================================================
+Total Tables: 118
+  - Provisioned: 82
+  - On-Demand: 36
+
+Estimated Monthly Costs (Provisioned Tables Only):
+  - Capacity (RCU + WCU): $795.01
+  - Storage: $253.45
+  - TOTAL: $1,048.45
+
+============================================================================================================================================
+KEY INSIGHTS & OPTIMIZATION OPPORTUNITIES
+============================================================================================================================================
+
+1. POTENTIALLY OVER-PROVISIONED TABLES
+   Tables with very high capacity relative to data size:
+--------------------------------------------------------------------------------------------------------------------------------------------
+   • AnalystRecommendationsIndia (ap-south-1): 125 total capacity units, 0.02 GB → $30.79/month
+   • AnalystRecommendations (us-east-1): 125 total capacity units, 0.13 GB → $27.05/month
+   • AnalystRecommendationsIndia (us-east-1): 125 total capacity units, 0.02 GB → $27.05/month
+
+2. CONSIDER ON-DEMAND MODE FOR:
+   Small provisioned tables with low capacity:
+--------------------------------------------------------------------------------------------------------------------------------------------
+   • RawFinanceArticlesIndiaTest (us-east-1): 15 capacity units → $179.94/month
+   • API_Activity_Log (us-east-1): 15 capacity units → $5.22/month
+   • InsiderData (us-east-1): 11 capacity units → $4.84/month
+   • FlyDataStream (us-east-1): 15 capacity units → $3.32/month
+   • SpotcheckAPIVarsIndia (ap-south-1): 10 capacity units → $3.24/month
+   • SpotcheckAuthorsIndia (ap-south-1): 10 capacity units → $3.24/month
+   • UserPortfolioStageIndia (ap-south-1): 10 capacity units → $3.24/month
+   • SpotcheckAPIUsersIndia (ap-south-1): 10 capacity units → $3.24/month
+   • SpotcheckUsersIndia (ap-south-1): 10 capacity units → $3.24/month
+   • SpotcheckUsersIndia (us-east-1): 10 capacity units → $2.85/month
+
+============================================================================================================================================
+NOTES:
+============================================================================================================================================
+• This estimate includes ONLY storage and provisioned capacity costs
+• Does NOT include: replication, backups, on-demand requests, streams, exports
+• Storage costs assume current table sizes (actual costs depend on September average)
+• On-demand tables show $0.00 (requires request metrics to estimate)
+• 36 on-demand tables found - actual costs depend on request volume
+• Compare with CUR data analysis for complete picture including replication & backups
+
+============================================================================================================================================

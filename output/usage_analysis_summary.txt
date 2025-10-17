@@ -1,0 +1,575 @@
+================================================================================
+DynamoDB Usage Analysis Summary
+================================================================================
+
+Total tables analyzed: 118
+
+ON-DEMAND TABLES
+--------------------------------------------------------------------------------
+Keep on-demand: 6
+Consider provisioned: 0
+
+
+================================================================================
+
+PROVISIONED TABLES
+--------------------------------------------------------------------------------
+OK: 0
+Reduce capacity: 8
+Consider on-demand: 63
+
+Over-provisioned tables:
+
+  • FinanceStocksMetaIndia (ap-south-1)
+    - RCU over-provisioned: 0.1% utilization (provisioned 50 RCU, avg rate 0.00 RCU, peak hour rate 1.28 RCU, wasting 50.00 RCU)
+    - WCU over-provisioned: 3.0% utilization (provisioned 14 WCU, avg rate 0.02 WCU, peak hour rate 12.18 WCU, wasting 14.44 WCU)
+    Current: 50 RCU, 14 WCU ($11.45/month)
+    Avg rate: 0.00 RCU, 0.02 WCU
+    Peak hour rate: 1.28 RCU, 12.18 WCU
+    
+    Option 1 - Reduce provisioned capacity:
+      Suggested: 2 RCU, 1 WCU ($0.66/month)
+      💰 Savings: $10.79/month
+    
+    Option 2 - Switch to on-demand:
+      On-demand cost: $1.47/month
+      💰 Savings: $9.98/month
+
+  • FinanceStocksMetaIndia (us-east-1)
+    - RCU over-provisioned: 0.1% utilization (provisioned 50 RCU, avg rate 0.00 RCU, peak hour rate 1.04 RCU, wasting 50.00 RCU)
+    - WCU over-provisioned: 4.3% utilization (provisioned 17 WCU, avg rate 0.03 WCU, peak hour rate 18.28 WCU, wasting 16.58 WCU)
+    Current: 50 RCU, 17 WCU ($12.45/month)
+    Avg rate: 0.00 RCU, 0.03 WCU
+    Peak hour rate: 1.04 RCU, 18.28 WCU
+    
+    Option 1 - Reduce provisioned capacity:
+      Suggested: 2 RCU, 1 WCU ($0.66/month)
+      💰 Savings: $11.80/month
+    
+    Option 2 - Switch to on-demand:
+      On-demand cost: $2.33/month
+      💰 Savings: $10.12/month
+
+  • FinanceAuthorsMetaIndia (us-east-1)
+    - RCU over-provisioned: 0.3% utilization (provisioned 26 RCU, avg rate 0.00 RCU, peak hour rate 1.77 RCU, wasting 25.55 RCU)
+    - WCU over-provisioned: 6.9% utilization (provisioned 11 WCU, avg rate 0.03 WCU, peak hour rate 18.19 WCU, wasting 10.84 WCU)
+    Current: 26 RCU, 11 WCU ($7.48/month)
+    Avg rate: 0.00 RCU, 0.03 WCU
+    Peak hour rate: 1.77 RCU, 18.19 WCU
+    
+    Option 1 - Reduce provisioned capacity:
+      Suggested: 1 RCU, 1 WCU ($0.56/month)
+      💰 Savings: $6.92/month
+    
+    Option 2 - Switch to on-demand:
+      On-demand cost: $2.47/month
+      💰 Savings: $5.01/month
+
+  • RawFinanceArticlesIndiaTest (us-east-1)
+    - WCU over-provisioned: 23.5% utilization (provisioned 157 WCU, avg rate 1.54 WCU, peak hour rate 428.93 WCU, wasting 155.46 WCU)
+    Current: 5 RCU, 157 WCU ($73.94/month)
+    Avg rate: 0.00 RCU, 1.54 WCU
+    Peak hour rate: 0.00 RCU, 428.93 WCU
+    
+    Option 1 - Reduce provisioned capacity:
+      Suggested: 1 RCU, 7 WCU ($3.37/month)
+      💰 Savings: $70.57/month
+    
+    Option 2 - Switch to on-demand:
+      On-demand cost: $119.43/month
+      💰 Savings: $-45.49/month
+
+  • FinanceStocksMeta (us-east-1)
+    - RCU over-provisioned: 2.5% utilization (provisioned 74 RCU, avg rate 0.08 RCU, peak hour rate 47.85 RCU, wasting 74.04 RCU)
+    - WCU over-provisioned: 0.0% utilization (provisioned 20 WCU, avg rate 0.00 WCU, peak hour rate 0.00 WCU, wasting 20.00 WCU)
+    Current: 74 RCU, 20 WCU ($16.30/month)
+    Avg rate: 0.08 RCU, 0.00 WCU
+    Peak hour rate: 47.85 RCU, 0.00 WCU
+    
+    Option 1 - Reduce provisioned capacity:
+      Suggested: 3 RCU, 1 WCU ($0.75/month)
+      💰 Savings: $15.55/month
+    
+    Option 2 - Switch to on-demand:
+      On-demand cost: $1.19/month
+      💰 Savings: $15.10/month
+
+  • RawFinanceArticles (us-east-1)
+    - WCU over-provisioned: 10.4% utilization (provisioned 10 WCU, avg rate 0.05 WCU, peak hour rate 4.68 WCU, wasting 10.39 WCU)
+    Current: 1 RCU, 10 WCU ($4.98/month)
+    Avg rate: 0.00 RCU, 0.05 WCU
+    Peak hour rate: 0.00 RCU, 4.68 WCU
+    
+    Option 1 - Reduce provisioned capacity:
+      Suggested: 1 RCU, 1 WCU ($0.56/month)
+      💰 Savings: $4.41/month
+    
+    Option 2 - Switch to on-demand:
+      On-demand cost: $3.52/month
+      💰 Savings: $1.46/month
+
+  • FinanceAuthorsMetaIndia (ap-south-1)
+    - RCU over-provisioned: 0.0% utilization (provisioned 25 RCU, avg rate 0.00 RCU, peak hour rate 0.00 RCU, wasting 25.00 RCU)
+    Current: 25 RCU, 6 WCU ($5.36/month)
+    Avg rate: 0.00 RCU, 0.02 WCU
+    Peak hour rate: 0.00 RCU, 10.42 WCU
+    
+    Option 1 - Reduce provisioned capacity:
+      Suggested: 1 RCU, 1 WCU ($0.56/month)
+      💰 Savings: $4.80/month
+    
+    Option 2 - Switch to on-demand:
+      On-demand cost: $1.28/month
+      💰 Savings: $4.09/month
+
+  • RawFinanceArticlesIndia (us-east-1)
+    - RCU over-provisioned: 0.0% utilization (provisioned 1000 RCU, avg rate 0.00 RCU, peak hour rate 0.00 RCU, wasting 1000.00 RCU)
+    - WCU over-provisioned: 10.5% utilization (provisioned 10 WCU, avg rate 0.04 WCU, peak hour rate 2.74 WCU, wasting 9.98 WCU)
+    Current: 1000 RCU, 10 WCU ($98.29/month)
+    Avg rate: 0.00 RCU, 0.04 WCU
+    Peak hour rate: 0.00 RCU, 2.74 WCU
+    
+    Option 1 - Reduce provisioned capacity:
+      Suggested: 50 RCU, 1 WCU ($5.15/month)
+      💰 Savings: $93.14/month
+    
+    Option 2 - Switch to on-demand:
+      On-demand cost: $3.40/month
+      💰 Savings: $94.89/month
+
+  Total potential savings (Option 1 - Reduce capacity): 1170 RCU-months, 232 WCU-months
+  💰 Total cost savings: $217.98/month ($2615.81/year)
+
+Tables that might benefit from on-demand:
+
+  • API_Activity_Log (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $5.15/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $5.15/month
+
+  • RawFInanceArticlesIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • SpotcheckTeamsBetaIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • InsiderData (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $4.77/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $4.77/month
+
+  • rapidAPITrackerIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.94/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.94/month
+
+  • SEC-Filings (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • FinanceAuthorsMeta (us-east-1)
+    - Very low usage: consumed 0.02 RCU-months (0.1% of 25 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $4.68/month (provisioned)
+    On-demand cost: $0.01/month
+    💰 Savings: $4.67/month
+
+  • TickerInfoDetailsIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • UserPortfolioStageIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • AnalystRecommendationsIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 25 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $7.02/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $7.02/month
+
+  • Benzinga (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.43/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.43/month
+
+  • FinanceArticlesIndia (us-east-1)
+    - Very low usage: consumed 0.09 RCU-months (0.4% of 25 provisioned), 0.02 WCU-months (0.2% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $7.02/month (provisioned)
+    On-demand cost: $0.12/month
+    💰 Savings: $6.90/month
+
+  • API_Activity_LogIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • StockQuotes (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 20 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective
+    Current cost: $11.23/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $11.23/month
+
+  • SpotcheckUsers (us-east-1)
+    - Very low usage: consumed 0.07 RCU-months (1.4% of 5 provisioned), 0.02 WCU-months (0.4% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.94/month (provisioned)
+    On-demand cost: $0.12/month
+    💰 Savings: $2.82/month
+
+  • SpotcheckAPIVars (us-east-1)
+    - Very low usage: consumed 0.07 RCU-months (1.4% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.05/month
+    💰 Savings: $2.76/month
+
+  • SpotcheckAuthors (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • ZoomEventsIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.57/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.57/month
+
+  • UserPortfolioIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.57/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.57/month
+
+  • StockQuotesIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 20 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective
+    Current cost: $11.23/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $11.23/month
+
+  • rapidAPITracker (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • MetabaseDataBackUpIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $5.62/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $5.62/month
+
+  • FinanceArticlesIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.02 WCU-months (0.2% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $5.62/month (provisioned)
+    On-demand cost: $0.06/month
+    💰 Savings: $5.55/month
+
+  • FlyDataStream (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $3.28/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $3.28/month
+
+  • testStockQuotesIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • SpotcheckTeamsBeta (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 50 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective
+    Current cost: $14.04/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $14.04/month
+
+  • AnalystRecommendations (us-east-1)
+    - Very low usage: consumed 0.20 RCU-months (0.7% of 28 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $7.27/month (provisioned)
+    On-demand cost: $0.13/month
+    💰 Savings: $7.15/month
+
+  • FinanceAuthorsAndAnalystsIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • AnalystRecommendationsIndia (us-east-1)
+    - Very low usage: consumed 0.07 RCU-months (0.3% of 25 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $7.02/month (provisioned)
+    On-demand cost: $0.04/month
+    💰 Savings: $6.98/month
+
+  • SpotcheckAPIVarsIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • PoliticalSpotcheckTopics (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • MoneyControl (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.43/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.43/month
+
+  • SeekingAlphaData (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.43/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.43/month
+
+  • rapidAPITrackerIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.94/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.94/month
+
+  • Volume_per_Source_Monitoring (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • PoliticalSpotcheckSources (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckUsersIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • FinanceAuthorsAndAnalysts (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • IEX_CacheIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 25 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $4.68/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $4.68/month
+
+  • IEX_CacheIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 25 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $4.68/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $4.68/month
+
+  • lexisStories (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SpotcheckTeams (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • StockQuotesIndia (us-east-1)
+    - Very low usage: consumed 0.08 RCU-months (0.4% of 20 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective
+    Current cost: $11.27/month (provisioned)
+    On-demand cost: $0.05/month
+    💰 Savings: $11.22/month
+
+  • SpotcheckAPIVarsIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.1% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.80/month
+
+  • SpotcheckUsersIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • FinanceStocksIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • FinanceStocks (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • API_Activity_Tracker (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.43/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.43/month
+
+  • testStockOHLCVIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.01 WCU-months (0.1% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.59/month (provisioned)
+    On-demand cost: $0.02/month
+    💰 Savings: $2.57/month
+
+  • FinanceArticleSummaryIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective
+    Current cost: $10.30/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $10.30/month
+
+  • API_Activity_LogIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • SpotcheckAPIUsersIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • SEC-FilingsIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • IEX_beta_usage (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • FinanceArticles (us-east-1)
+    - Very low usage: consumed 0.36 RCU-months (1.4% of 25 provisioned), 0.00 WCU-months (0.0% of 10 provisioned) - on-demand likely more cost-effective
+    Current cost: $7.02/month (provisioned)
+    On-demand cost: $0.23/month
+    💰 Savings: $6.79/month
+
+  • StockNewsCounter (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • IEX_Cache (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 25 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $4.68/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $4.68/month
+
+  • NobiasCollegeInfoIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • NobiasCollegeInfo (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 1 provisioned) - on-demand likely more cost-effective
+    Current cost: $0.56/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $0.56/month
+
+  • FinanceArticleSummaryIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 10 provisioned), 0.00 WCU-months (0.0% of 20 provisioned) - on-demand likely more cost-effective
+    Current cost: $10.30/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $10.30/month
+
+  • SpotcheckAuthorsIndia (ap-south-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  • MoneyControl (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 1 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.43/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.43/month
+
+  • SpotcheckAPIUsersIndia (us-east-1)
+    - Very low usage: consumed 0.00 RCU-months (0.0% of 5 provisioned), 0.00 WCU-months (0.0% of 5 provisioned) - on-demand likely more cost-effective
+    Current cost: $2.81/month (provisioned)
+    On-demand cost: $0.00/month
+    💰 Savings: $2.81/month
+
+  💰 Total cost savings from switching to on-demand: $220.65/month ($2647.80/year)
+
+================================================================================
+
+SKIPPED TABLES (No Usage Data)
+--------------------------------------------------------------------------------
+Total skipped: 41
+
+Created after September: 1 tables
+  - StripePaymentEventUsProd (us-east-1)
+
+No CloudWatch metrics for September: 40 tables
+  - BankTransactionIndiaTempStage (ap-south-1)
+  - DemoUsersIndiaStage (ap-south-1)
+  - DigioEventsIndia (ap-south-1)
+  - DigioEventsIndiaStage (ap-south-1)
+  - FinvuEventsIndia (ap-south-1)
+  - FinvuEventsIndiaStage (ap-south-1)
+  - MFCentralEventsIndia (ap-south-1)
+  - MFCentralEventsIndiaStage (ap-south-1)
+  - NobiasConfigIndia (ap-south-1)
+  - NobiasQuotesIndia (ap-south-1)
+  - NotificationLogsIndia (ap-south-1)
+  - NotificationLogsIndiaStage (ap-south-1)
+  - NotificationTemplate (ap-south-1)
+  - NotificationTemplateStage (ap-south-1)
+  - StockOHLCVDataIndia (ap-south-1)
+  - StockOHLCVDataIndia (us-east-1)
+  - StripePaymentEventUsStage (us-east-1)
+  - TransactionSyncLog (us-east-1)
+  - TransactionSyncLogStage (us-east-1)
+  - UPIPaymentIndia (ap-south-1)
+  - UPIPaymentIndiaStage (ap-south-1)
+  - UsersUpdateAllocationLogsIndiaProd (ap-south-1)
+  - UsersUpdateAllocationLogsIndiaStage (ap-south-1)
+  - ZoomEventsStageIndia (ap-south-1)
+  - nobias-terraform-states-us (us-east-1)
+  - nobias-tfstate-core (ap-south-1)
+  - nobias-tfstate-ecscron-us-prod (us-east-1)
+  - nobias-tfstate-ecscron-us-stage (us-east-1)
+  - nobias-tfstate-infra-parse-pdf (ap-south-1)
+  - nobias-tfstate-integration-prod (ap-south-1)
+  - nobias-tfstate-integration-stage (ap-south-1)
+  - nobias-tfstate-notification-prod (ap-south-1)
+  - nobias-tfstate-notification-stage (ap-south-1)
+  - nobias-tfstate-notificationsystem (ap-south-1)
+  - nobias-tfstate-tickers-us-prod (us-east-1)
+  - sec-calculated-exports (us-east-1)
+  - sec-daily-exports (us-east-1)
+  - sec-ingestion-completion (us-east-1)
+  - tempStockQuotesIndia (us-east-1)
+  - testTableForKomal (ap-south-1)
+

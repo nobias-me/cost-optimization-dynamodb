@@ -1,0 +1,642 @@
+[
+  {
+    "name": "API_Activity_Log",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 5.148,
+    "ondemand_cost": 0.00022500000000000002,
+    "savings": 5.147774999999999
+  },
+  {
+    "name": "RawFInanceArticlesIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "SpotcheckTeamsBetaIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "InsiderData",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 4.7736,
+    "ondemand_cost": 0.0,
+    "savings": 4.7736
+  },
+  {
+    "name": "rapidAPITrackerIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.9359999999999999,
+    "ondemand_cost": 0.0,
+    "savings": 0.9359999999999999
+  },
+  {
+    "name": "SEC-Filings",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "FinanceAuthorsMeta",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 4.68,
+    "ondemand_cost": 0.011189875,
+    "savings": 4.668810124999999
+  },
+  {
+    "name": "TickerInfoDetailsIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "UserPortfolioStageIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5617625,
+    "ondemand_cost": 0.000730375,
+    "savings": 0.5610321250000001
+  },
+  {
+    "name": "AnalystRecommendationsIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 7.02,
+    "ondemand_cost": 1.7125e-05,
+    "savings": 7.019982874999999
+  },
+  {
+    "name": "Benzinga",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.4335999999999998,
+    "ondemand_cost": 0.0,
+    "savings": 2.4335999999999998
+  },
+  {
+    "name": "FinanceArticlesIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 7.02,
+    "ondemand_cost": 0.12354037500000001,
+    "savings": 6.896459624999999
+  },
+  {
+    "name": "API_Activity_LogIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "StockQuotes",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 11.232,
+    "ondemand_cost": 0.0,
+    "savings": 11.232
+  },
+  {
+    "name": "SpotcheckUsers",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.940653702380952,
+    "ondemand_cost": 0.12233725000000001,
+    "savings": 2.8183164523809516
+  },
+  {
+    "name": "SpotcheckAPIVars",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.80811375,
+    "ondemand_cost": 0.045681,
+    "savings": 2.76243275
+  },
+  {
+    "name": "SpotcheckAuthors",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "ZoomEventsIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5714526315789473,
+    "ondemand_cost": 0.0,
+    "savings": 0.5714526315789473
+  },
+  {
+    "name": "UserPortfolioIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5670458181818182,
+    "ondemand_cost": 1e-06,
+    "savings": 0.5670448181818182
+  },
+  {
+    "name": "StockQuotesIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 11.232,
+    "ondemand_cost": 0.0,
+    "savings": 11.232
+  },
+  {
+    "name": "rapidAPITracker",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "MetabaseDataBackUpIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 5.616,
+    "ondemand_cost": 0.0,
+    "savings": 5.616
+  },
+  {
+    "name": "FinanceArticlesIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 5.616,
+    "ondemand_cost": 0.06374500000000001,
+    "savings": 5.552255
+  },
+  {
+    "name": "FlyDataStream",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 3.276,
+    "ondemand_cost": 0.0,
+    "savings": 3.276
+  },
+  {
+    "name": "testStockQuotesIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "SpotcheckTeamsBeta",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 14.04,
+    "ondemand_cost": 0.0018742499999999998,
+    "savings": 14.038125749999999
+  },
+  {
+    "name": "AnalystRecommendations",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 7.274565587301587,
+    "ondemand_cost": 0.12904125,
+    "savings": 7.145524337301587
+  },
+  {
+    "name": "FinanceAuthorsAndAnalystsIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "AnalystRecommendationsIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 7.021875714285714,
+    "ondemand_cost": 0.043769999999999996,
+    "savings": 6.9781057142857135
+  },
+  {
+    "name": "SpotcheckAPIVarsIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0004945,
+    "savings": 2.8075055
+  },
+  {
+    "name": "PoliticalSpotcheckTopics",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "MoneyControl",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 2.4335999999999998,
+    "ondemand_cost": 0.0,
+    "savings": 2.4335999999999998
+  },
+  {
+    "name": "SeekingAlphaData",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.4335999999999998,
+    "ondemand_cost": 0.0,
+    "savings": 2.4335999999999998
+  },
+  {
+    "name": "rapidAPITrackerIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.9359999999999999,
+    "ondemand_cost": 0.0,
+    "savings": 0.9359999999999999
+  },
+  {
+    "name": "Volume_per_Source_Monitoring",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "PoliticalSpotcheckSources",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "SpotcheckUsersIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "FinanceAuthorsAndAnalysts",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "IEX_CacheIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 4.68,
+    "ondemand_cost": 0.0,
+    "savings": 4.68
+  },
+  {
+    "name": "IEX_CacheIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 4.68,
+    "ondemand_cost": 3.7375e-05,
+    "savings": 4.679962625
+  },
+  {
+    "name": "lexisStories",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "SpotcheckTeams",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "StockQuotesIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 11.273315599206349,
+    "ondemand_cost": 0.053400375,
+    "savings": 11.219915224206348
+  },
+  {
+    "name": "SpotcheckAPIVarsIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0030477499999999997,
+    "savings": 2.80495225
+  },
+  {
+    "name": "SpotcheckUsersIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "FinanceStocksIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "FinanceStocks",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "API_Activity_Tracker",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.4335999999999998,
+    "ondemand_cost": 0.0,
+    "savings": 2.4335999999999998
+  },
+  {
+    "name": "testStockOHLCVIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 2.5910625,
+    "ondemand_cost": 0.019001625000000005,
+    "savings": 2.572060875
+  },
+  {
+    "name": "FinanceArticleSummaryIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 10.296,
+    "ondemand_cost": 1.375e-05,
+    "savings": 10.295986249999999
+  },
+  {
+    "name": "API_Activity_LogIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "SpotcheckAPIUsersIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.000744625,
+    "savings": 2.807255375
+  },
+  {
+    "name": "SEC-FilingsIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "IEX_beta_usage",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "FinanceArticles",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 7.02,
+    "ondemand_cost": 0.23034949999999998,
+    "savings": 6.7896505
+  },
+  {
+    "name": "StockNewsCounter",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "IEX_Cache",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 4.68,
+    "ondemand_cost": 0.000134,
+    "savings": 4.679866
+  },
+  {
+    "name": "NobiasCollegeInfoIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "NobiasCollegeInfo",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0.0,
+    "savings": 0.5616
+  },
+  {
+    "name": "FinanceArticleSummaryIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 10.296,
+    "ondemand_cost": 1.8125e-05,
+    "savings": 10.295981874999999
+  },
+  {
+    "name": "SpotcheckAuthorsIndia",
+    "region": "ap-south-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "MoneyControl",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.4335999999999998,
+    "ondemand_cost": 0.0,
+    "savings": 2.4335999999999998
+  },
+  {
+    "name": "SpotcheckAPIUsersIndia",
+    "region": "us-east-1",
+    "reason": "Very low usage",
+    "current_cost": 2.808,
+    "ondemand_cost": 0.0,
+    "savings": 2.808
+  },
+  {
+    "name": "FinanceStocksMetaIndia",
+    "region": "ap-south-1",
+    "reason": "Over-provisioned, on-demand cheaper",
+    "current_cost": 11.4486125,
+    "ondemand_cost": 1.4671418750000003,
+    "savings": 9.981470625
+  },
+  {
+    "name": "FinanceStocksMetaIndia",
+    "region": "us-east-1",
+    "reason": "Over-provisioned, on-demand cheaper",
+    "current_cost": 12.45244361111111,
+    "ondemand_cost": 2.328167875,
+    "savings": 10.12427573611111
+  },
+  {
+    "name": "FinanceAuthorsMetaIndia",
+    "region": "us-east-1",
+    "reason": "Over-provisioned, on-demand cheaper",
+    "current_cost": 7.477560019841269,
+    "ondemand_cost": 2.4650905000000005,
+    "savings": 5.012469519841268
+  },
+  {
+    "name": "FinanceStocksMeta",
+    "region": "us-east-1",
+    "reason": "Over-provisioned, on-demand cheaper",
+    "current_cost": 16.296948003968254,
+    "ondemand_cost": 1.1919556249999999,
+    "savings": 15.104992378968253
+  },
+  {
+    "name": "RawFinanceArticles",
+    "region": "us-east-1",
+    "reason": "Over-provisioned, on-demand cheaper",
+    "current_cost": 4.975564285714285,
+    "ondemand_cost": 3.5170212500000004,
+    "savings": 1.458543035714285
+  },
+  {
+    "name": "FinanceAuthorsMetaIndia",
+    "region": "ap-south-1",
+    "reason": "Over-provisioned, on-demand cheaper",
+    "current_cost": 5.361958333333333,
+    "ondemand_cost": 1.2763600000000002,
+    "savings": 4.0855983333333326
+  },
+  {
+    "name": "RawFinanceArticlesIndia",
+    "region": "us-east-1",
+    "reason": "Over-provisioned, on-demand cheaper",
+    "current_cost": 98.28991662698411,
+    "ondemand_cost": 3.3991100000000003,
+    "savings": 94.8908066269841
+  },
+  {
+    "name": "DemoUsersIndiaStage",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0,
+    "savings": 0.5616
+  },
+  {
+    "name": "FinvuEventsIndiaStage",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0,
+    "savings": 0.5616
+  },
+  {
+    "name": "NotificationTemplateStage",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0,
+    "savings": 0.5616
+  },
+  {
+    "name": "DigioEventsIndia",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0,
+    "savings": 0.5616
+  },
+  {
+    "name": "NotificationTemplate",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0,
+    "savings": 0.5616
+  },
+  {
+    "name": "FinvuEventsIndia",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 8.424,
+    "ondemand_cost": 0,
+    "savings": 8.424
+  },
+  {
+    "name": "DigioEventsIndiaStage",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0,
+    "savings": 0.5616
+  },
+  {
+    "name": "NobiasQuotesIndia",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 0.5616,
+    "ondemand_cost": 0,
+    "savings": 0.5616
+  },
+  {
+    "name": "StockOHLCVDataIndia",
+    "region": "us-east-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 5.616,
+    "ondemand_cost": 0,
+    "savings": 5.616
+  },
+  {
+    "name": "StockOHLCVDataIndia",
+    "region": "ap-south-1",
+    "reason": "No usage, wasting money",
+    "current_cost": 5.616,
+    "ondemand_cost": 0,
+    "savings": 5.616
+  }
+]

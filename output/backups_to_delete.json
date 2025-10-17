@@ -1,0 +1,191 @@
+[
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01621700396814-9a729b49",
+    "creation_date": "2021-05-22T12:19:56.814000-04:00",
+    "size_gb": 70.66858072765172,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01612918428804-8aa7205c",
+    "creation_date": "2021-02-09T19:53:48.804000-05:00",
+    "size_gb": 57.990002864040434,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01608758804610-e2eb20de",
+    "creation_date": "2020-12-23T16:26:44.610000-05:00",
+    "size_gb": 52.67059111222625,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01608422975707-511ddfec",
+    "creation_date": "2020-12-19T19:09:35.707000-05:00",
+    "size_gb": 52.34574079141021,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01607981934159-64a9428a",
+    "creation_date": "2020-12-14T16:38:54.159000-05:00",
+    "size_gb": 51.80441484879702,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01605574179665-3eeda5b0",
+    "creation_date": "2020-11-16T19:49:39.665000-05:00",
+    "size_gb": 48.602999253198504,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01600804406009-c533d336",
+    "creation_date": "2020-09-22T15:53:26.009000-04:00",
+    "size_gb": 43.84735729172826,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01595363799377-a9b37a99",
+    "creation_date": "2020-07-21T16:36:39.377000-04:00",
+    "size_gb": 37.75062446575612,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01594683459305-adf505ad",
+    "creation_date": "2020-07-13T19:37:39.305000-04:00",
+    "size_gb": 37.09851980954409,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceArticles",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceArticles/backup/01590784610705-421ee4ce",
+    "creation_date": "2020-05-29T16:36:50.705000-04:00",
+    "size_gb": 27.209676798433065,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceAuthors",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceAuthors/backup/01590805259193-82e93ffc",
+    "creation_date": "2020-05-29T22:20:59.193000-04:00",
+    "size_gb": 0.01788586750626564,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceStocks",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceStocks/backup/01598220875821-655b17c6",
+    "creation_date": "2020-08-23T18:14:35.821000-04:00",
+    "size_gb": 0.035357825458049774,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "Benzinga",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/Benzinga/backup/01598392500347-e73f5383",
+    "creation_date": "2020-08-25T17:55:00.347000-04:00",
+    "size_gb": 0.0566034447401762,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "Benzinga",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/Benzinga/backup/01598468609346-9ae7dc2a",
+    "creation_date": "2020-08-26T15:03:29.346000-04:00",
+    "size_gb": 0.03798677492886782,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceAuthorsTemp",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceAuthorsTemp/backup/01599668743542-6e13295d",
+    "creation_date": "2020-09-09T12:25:43.542000-04:00",
+    "size_gb": 0.028985139913856983,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceAuthorsTest",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceAuthorsTest/backup/01599668775407-a529f0dd",
+    "creation_date": "2020-09-09T12:26:15.407000-04:00",
+    "size_gb": 0.04250012990087271,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceStocks",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceStocks/backup/01606951675724-f3ba649c",
+    "creation_date": "2020-12-02T18:27:55.724000-05:00",
+    "size_gb": 0.06827543303370476,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceStocks",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceStocks/backup/01609552061414-5468cdc3",
+    "creation_date": "2021-01-01T20:47:41.414000-05:00",
+    "size_gb": 0.14909426495432854,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceStocks",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceStocks/backup/01610487145785-7615f315",
+    "creation_date": "2021-01-12T16:32:25.785000-05:00",
+    "size_gb": 0.15352075826376677,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceAuthorsAndAnalysts",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceAuthorsAndAnalysts/backup/01612890965721-dfcc524d",
+    "creation_date": "2021-02-09T12:16:05.721000-05:00",
+    "size_gb": 0.061094860546290874,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "Benzinga",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/Benzinga/backup/01613158649376-a7ab803b",
+    "creation_date": "2021-02-12T14:37:29.376000-05:00",
+    "size_gb": 0.043165549635887146,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "Benzinga",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/Benzinga/backup/01614647472189-5c410ae0",
+    "creation_date": "2021-03-01T20:11:12.189000-05:00",
+    "size_gb": 0.043656714260578156,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "Benzinga",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/Benzinga/backup/01617916031521-e3bbe662",
+    "creation_date": "2021-04-08T17:07:11.521000-04:00",
+    "size_gb": 0.04448976740241051,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceAuthors",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceAuthors/backup/01623862625451-b1db428d",
+    "creation_date": "2021-06-16T12:57:05.451000-04:00",
+    "size_gb": 0.07739511970430613,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceAuthors",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceAuthors/backup/01623876900406-af406286",
+    "creation_date": "2021-06-16T16:55:00.406000-04:00",
+    "size_gb": 0.07739511970430613,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "FinanceAuthors",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/FinanceAuthors/backup/01628783264670-74812173",
+    "creation_date": "2021-08-12T11:47:44.670000-04:00",
+    "size_gb": 0.04869740828871727,
+    "region": "us-east-1"
+  },
+  {
+    "table_name": "SpotcheckUsers",
+    "backup_arn": "arn:aws:dynamodb:us-east-1:051011752121:table/SpotcheckUsers/backup/01641786468422-a3cb275a",
+    "creation_date": "2022-01-09T22:47:48.422000-05:00",
+    "size_gb": 0.002608618699014187,
+    "region": "us-east-1"
+  }
+]
